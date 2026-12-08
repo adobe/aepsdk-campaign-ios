@@ -38,7 +38,9 @@ playground.xcworkspace
 # Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
 # Packages/
 # Package.pins
-# Package.resolved
+# Only the root Package.resolved is ignored (a library must not pin its consumers);
+# the test and sample app projects commit theirs.
+/Package.resolved
 # *.xcodeproj
 #
 # Xcode automatically generates this directory with a .xcworkspacedata file and xcuserdata
@@ -95,3 +97,10 @@ iOSInjectionProject/
 
 Pods/
 .vscode/
+
+## Temporary packages created by Makefile scripts
+TestProject/
+Swift6Consumer/
+
+## Released dependency XCFrameworks downloaded by `make setup-deps`
+.deps/
