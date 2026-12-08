@@ -1,6 +1,5 @@
 # Adobe Experience Platform Campaign SDK
 
-[![Cocoapods](https://img.shields.io/github/v/release/adobe/aepsdk-campaign-ios?color=orange&label=CocoaPods&logo=apple&logoColor=white&sort=semver)](https://cocoapods.org/pods/AEPCampaign)
 [![SPM](https://img.shields.io/github/v/release/adobe/aepsdk-campaign-ios?color=orange&label=SPM&logo=apple&logoColor=white&sort=semver)](https://github.com/adobe/aepsdk-campaign-ios/releases)
 [![CircleCI](https://img.shields.io/circleci/project/github/adobe/aepsdk-campaign-ios/main.svg?logo=circleci&label=Build)](https://circleci.com/gh/adobe/workflows/aepsdk-campaign-ios)
 <!--[![Code Coverage](https://img.shields.io/codecov/c/github/adobe/aepsdk-campaign-ios/main.svg?logo=codecov&label=Coverage)](https://codecov.io/gh/adobe/aepsdk-campaign-ios/branch/main)-->
@@ -15,40 +14,7 @@ The AEPCampaign extension represents the Campaign Standard Adobe Experience Plat
 - iOS 15 to 27
 
 ## Installation
-These are currently the supported installation options:
-
-### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-```ruby
-# Podfile
-use_frameworks!
-
-# For app development, include all the following pods
-target 'YOUR_TARGET_NAME' do
-    pod 'AEPCampaign'
-    pod 'AEPCore'
-    pod 'AEPServices'
-    pod 'AEPIdentity'
-    pod 'AEPRulesEngine'
-    pod `AEPUserProfile`
-    pod `AEPLifecycle`
-    pod `AEPSignal`
-end
-
-# For extension development, include AEPCampaign and its dependencies
-target 'YOUR_TARGET_NAME' do
-    pod 'AEPCampaign'
-    pod 'AEPCore'
-    pod 'AEPServices'
-    pod 'AEPIdentity'
-    pod 'AEPRulesEngine'
-end
-```
-
-Replace `YOUR_TARGET_NAME` and then, in the `Podfile` directory, type:
-
-```bash
-$ pod install
-```
+AEPCampaign is distributed through Swift Package Manager and as an XCFramework.
 
 ### [Swift Package Manager](https://github.com/apple/swift-package-manager)
 
@@ -73,13 +39,57 @@ targets: [
 ]
 ```
 
-### Project Reference
-
-Include `AEPCampaign.xcodeproj` in the targeted Xcode project and link all necessary libraries to your app target.
-
 ### Binaries
 
-Run `make archive` from the root directory to generate `.xcframeworks` for each module under the `build` folder. Drag and drop all `.xcframeworks` to your app target in Xcode.
+To generate `AEPCampaign.xcframework`, run the following Makefile target from the project root directory:
+
+```bash
+$ make archive
+```
+
+This generates the xcframework under the `build` folder. Drag and drop the `.xcframework` to your app target in Xcode.
+
+## Development
+
+The project uses Swift Package Manager only. AEPCampaign supports iOS only.
+
+| Path | Purpose |
+| --- | --- |
+| `Package.swift` | The shipped `AEPCampaign` library |
+| `TestApps/AEPCampaignSPMTests/AEPCampaignSPMTests.xcodeproj` | Unit and functional tests. Uses this checkout as a local package and resolves AEPCore and AEPTestUtils by URL |
+| `TestApps/AEPCampaignTestApps.xcodeproj` | Sample app (`CampaignTester`) |
+| `AEPCampaign.xcodeproj` | Framework target used only to build the release XCFramework |
+
+To try local changes of another AEP package, drag its folder into the open project in Xcode (local package override). Do not commit that change.
+
+#### Open the projects
+
+~~~
+make open-tests   # test project
+make open-app     # sample app
+make open         # framework project (downloads the core XCFrameworks into .deps first)
+~~~
+
+#### Command line integration
+
+| Command | What it does |
+| --- | --- |
+| `make test` | Unit and functional tests on iOS |
+| `make unit-test-ios`, `make functional-test-ios` | One test suite |
+| `make build-sample-apps` | Builds the sample app |
+| `make archive` | Builds `AEPCampaign.xcframework` against the released core XCFrameworks (`make setup-deps`) |
+| `make test-SPM-integration` | Builds a package that depends on this checkout |
+| `make build-swift6`, `make test-swift6-consumer` | Swift 6 language mode build and Swift 6 consumer |
+| `make build-min-toolchain` | Builds the package with the active toolchain (CI runs it on Xcode 15.4) |
+| `make check-test-setup` | Checks that tests stay out of `Package.swift` and the framework project matches it |
+| `make lint` | Runs SwiftLint (`brew install swiftlint`) |
+
+### Kept until aepsdk-commons is fixed
+The GitHub workflows call the shared [aepsdk-commons](https://github.com/adobe/aepsdk-commons) workflows, which still run CocoaPods steps in their released versions. Until those steps become optional, this repository keeps:
+- `Gemfile` (stub): the shared `ios-setup-dependencies-action` runs `bundle install`.
+- `make ci-pod-install` and `make test-podspec` (no-op): still called by the shared aepsdk-commons workflows.
+
+CocoaPods is not used anywhere else.
 
 ## Documentation
 
