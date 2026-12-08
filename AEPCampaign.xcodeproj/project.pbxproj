@@ -230,7 +230,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1240;
-				LastUpgradeCheck = 1220;
+				LastUpgradeCheck = 2700;
 				TargetAttributes = {
 					3D10A5F4262581650049BDA1 = {
 						CreatedOnToolsVersion = 12.2;
