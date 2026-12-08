@@ -73,7 +73,7 @@
 		3D46573E2637739D00BFC421 /* CampaignCacheable.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CampaignCacheable.swift; sourceTree = "<group>"; };
 		3D4657D326449FA900BFC421 /* CampaignMessageAssetsCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignMessageAssetsCache.swift; sourceTree = "<group>"; };
 		3D46589B264DF98900BFC421 /* FileManager+Campaign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FileManager+Campaign.swift"; sourceTree = "<group>"; };
-		3D4658B02652F58900BFC421 /* CampaignRulesCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CampaignRulesCache.swift; path = AEPCampaign/Sources/Rules/CampaignRulesCache.swift; sourceTree = SOURCE_ROOT; };
+		3D4658B02652F58900BFC421 /* CampaignRulesCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CampaignRulesCache.swift; path = AEPCampaign/Sources/rules/CampaignRulesCache.swift; sourceTree = SOURCE_ROOT; };
 		3D6B0A772660DC69006E87B5 /* IAMTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAMTypes.swift; sourceTree = "<group>"; };
 		6E1382C4B97CFF94DFA9B4D2 /* AEPServices.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPServices.xcframework; path = .deps/AEPServices.xcframework; sourceTree = "<group>"; };
 		B32ABE4004F33FD35E03DDDC /* AEPCore.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; name = AEPCore.xcframework; path = .deps/AEPCore.xcframework; sourceTree = "<group>"; };
