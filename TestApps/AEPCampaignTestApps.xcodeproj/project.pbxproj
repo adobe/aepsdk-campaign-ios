@@ -1,0 +1,412 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		ECAB69A19DD46B85E473C272 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDFE09EA70AA013C6171DBDE /* WebKit.framework */; };
+		456BA6E022B8131C6EBC71F0 /* AEPCampaign in Frameworks */ = {isa = PBXBuildFile; productRef = 8C69650ED265295682C4353D /* AEPCampaign */; };
+		7EEDFC1A3763E8C5B9BB646B /* AEPCore in Frameworks */ = {isa = PBXBuildFile; productRef = 41914949C103CE1BA5B83E24 /* AEPCore */; };
+		C0474E89CC3E27335717A576 /* AEPServices in Frameworks */ = {isa = PBXBuildFile; productRef = 8C8CDF377B96459AFBBA6C8D /* AEPServices */; };
+		FBF11BFBF38EF32938A80906 /* AEPIdentity in Frameworks */ = {isa = PBXBuildFile; productRef = 9BE4F9BB60BF0A90B1575DBF /* AEPIdentity */; };
+		16A8C618013AC12F46E71A5C /* AEPLifecycle in Frameworks */ = {isa = PBXBuildFile; productRef = D29B2DCCF1F3609AFE43EB98 /* AEPLifecycle */; };
+		E3D29760ABFCCA177136AD22 /* AEPSignal in Frameworks */ = {isa = PBXBuildFile; productRef = 5D7A6454742784E04589B3C0 /* AEPSignal */; };
+		70A69969B8052727B0C6497F /* AEPUserProfile in Frameworks */ = {isa = PBXBuildFile; productRef = 7D11D621B146920AB59A9E98 /* AEPUserProfile */; };
+		39B6F16900EDF8482416AC89 /* AEPAssurance in Frameworks */ = {isa = PBXBuildFile; productRef = 3DCE567963FC46528E64A3DA /* AEPAssurance */; };
+		1452A4EEFB81CD620EE62701 /* AEPPlaces in Frameworks */ = {isa = PBXBuildFile; productRef = C7A42627D39A32B4F917E621 /* AEPPlaces */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		19C59F6DAF07963E11E673DC /* CampaignTester.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CampaignTester.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDFE09EA70AA013C6171DBDE /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6CDF77BF916E1DD384C03A97 /* Exceptions for "CampaignTester" folder in "CampaignTester" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CampaignTester.entitlements,
+				Info.plist,
+				"Preview Content/Preview Assets.xcassets",
+			);
+			target = 81D98C51EAAAC55214D4580C /* CampaignTester */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EF5CED4E6B26F0D769437A75 /* CampaignTester */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6CDF77BF916E1DD384C03A97 /* Exceptions for "CampaignTester" folder in "CampaignTester" target */,
+			);
+			name = CampaignTester;
+			path = ../CampaignTester;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F53879CA55E67086F088C87F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ECAB69A19DD46B85E473C272 /* WebKit.framework in Frameworks */,
+				456BA6E022B8131C6EBC71F0 /* AEPCampaign in Frameworks */,
+				7EEDFC1A3763E8C5B9BB646B /* AEPCore in Frameworks */,
+				C0474E89CC3E27335717A576 /* AEPServices in Frameworks */,
+				FBF11BFBF38EF32938A80906 /* AEPIdentity in Frameworks */,
+				16A8C618013AC12F46E71A5C /* AEPLifecycle in Frameworks */,
+				E3D29760ABFCCA177136AD22 /* AEPSignal in Frameworks */,
+				70A69969B8052727B0C6497F /* AEPUserProfile in Frameworks */,
+				39B6F16900EDF8482416AC89 /* AEPAssurance in Frameworks */,
+				1452A4EEFB81CD620EE62701 /* AEPPlaces in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D109204F04DA944743CB0665 = {
+			isa = PBXGroup;
+			children = (
+				EF5CED4E6B26F0D769437A75 /* CampaignTester */,
+				D8BE93DA4B75041B767D799F /* Frameworks */,
+				64893300E2F8F6B826821653 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D8BE93DA4B75041B767D799F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EDFE09EA70AA013C6171DBDE /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		64893300E2F8F6B826821653 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				19C59F6DAF07963E11E673DC /* CampaignTester.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81D98C51EAAAC55214D4580C /* CampaignTester */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA665E56CA2F1EAE1CC44B52 /* Build configuration list for PBXNativeTarget "CampaignTester" */;
+			buildPhases = (
+				84DC72F5F510FE5F8553FE2C /* Sources */,
+				F53879CA55E67086F088C87F /* Frameworks */,
+				FAA9962E6542669BF11F132F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EF5CED4E6B26F0D769437A75 /* CampaignTester */,
+			);
+			name = CampaignTester;
+			packageProductDependencies = (
+				8C69650ED265295682C4353D /* AEPCampaign */,
+				41914949C103CE1BA5B83E24 /* AEPCore */,
+				8C8CDF377B96459AFBBA6C8D /* AEPServices */,
+				9BE4F9BB60BF0A90B1575DBF /* AEPIdentity */,
+				D29B2DCCF1F3609AFE43EB98 /* AEPLifecycle */,
+				5D7A6454742784E04589B3C0 /* AEPSignal */,
+				7D11D621B146920AB59A9E98 /* AEPUserProfile */,
+				3DCE567963FC46528E64A3DA /* AEPAssurance */,
+				C7A42627D39A32B4F917E621 /* AEPPlaces */,
+			);
+			productName = CampaignTester;
+			productReference = 19C59F6DAF07963E11E673DC /* CampaignTester.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		36E9BBF3D79C77D2709F4FE8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					81D98C51EAAAC55214D4580C = {
+						CreatedOnToolsVersion = 12.5;
+					};
+				};
+			};
+			buildConfigurationList = E351DDF37DDCE02A80E123E6 /* Build configuration list for PBXProject "AEPCampaignTestApps" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D109204F04DA944743CB0665;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				50103FE867EE70DC0BA44B57 /* XCLocalSwiftPackageReference ".." */,
+				8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */,
+				8B4A771E92C428A76C9394F2 /* XCRemoteSwiftPackageReference "aepsdk-userprofile-ios" */,
+				5602EEC4B2A868D09A5EB95C /* XCRemoteSwiftPackageReference "aepsdk-assurance-ios" */,
+				D36AB155FA1EB396F29873F7 /* XCRemoteSwiftPackageReference "aepsdk-places-ios" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 64893300E2F8F6B826821653 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81D98C51EAAAC55214D4580C /* CampaignTester */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FAA9962E6542669BF11F132F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		84DC72F5F510FE5F8553FE2C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6A4FA20A8CF628EAC771F4E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D72CF1B638B23D5B861DFED9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A7832CE44C893DFA2F07126A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(SRCROOT)/../CampaignTester/CampaignTester.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"$(SRCROOT)/../CampaignTester/Preview Content\"";
+				DEVELOPMENT_TEAM = FKGEE875K4;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/../CampaignTester/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.CampaignTester;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A5FE967348D3E627ECE3DDE8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "$(SRCROOT)/../CampaignTester/CampaignTester.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"$(SRCROOT)/../CampaignTester/Preview Content\"";
+				DEVELOPMENT_TEAM = FKGEE875K4;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = "$(SRCROOT)/../CampaignTester/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.CampaignTester;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E351DDF37DDCE02A80E123E6 /* Build configuration list for PBXProject "AEPCampaignTestApps" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A4FA20A8CF628EAC771F4E5 /* Debug */,
+				D72CF1B638B23D5B861DFED9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA665E56CA2F1EAE1CC44B52 /* Build configuration list for PBXNativeTarget "CampaignTester" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7832CE44C893DFA2F07126A /* Debug */,
+				A5FE967348D3E627ECE3DDE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		50103FE867EE70DC0BA44B57 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5602EEC4B2A868D09A5EB95C /* XCRemoteSwiftPackageReference "aepsdk-assurance-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adobe/aepsdk-assurance-ios.git";
+			requirement = {
+				branch = ios-27;
+				kind = branch;
+			};
+		};
+		8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adobe/aepsdk-core-ios.git";
+			requirement = {
+				branch = ios27-spm;
+				kind = branch;
+			};
+		};
+		D36AB155FA1EB396F29873F7 /* XCRemoteSwiftPackageReference "aepsdk-places-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adobe/aepsdk-places-ios.git";
+			requirement = {
+				branch = ios-27;
+				kind = branch;
+			};
+		};
+		8B4A771E92C428A76C9394F2 /* XCRemoteSwiftPackageReference "aepsdk-userprofile-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/adobe/aepsdk-userprofile-ios.git";
+			requirement = {
+				branch = ios-27;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8C69650ED265295682C4353D /* AEPCampaign */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 50103FE867EE70DC0BA44B57 /* XCLocalSwiftPackageReference ".." */;
+			productName = AEPCampaign;
+		};
+		41914949C103CE1BA5B83E24 /* AEPCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */;
+			productName = AEPCore;
+		};
+		8C8CDF377B96459AFBBA6C8D /* AEPServices */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */;
+			productName = AEPServices;
+		};
+		9BE4F9BB60BF0A90B1575DBF /* AEPIdentity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */;
+			productName = AEPIdentity;
+		};
+		D29B2DCCF1F3609AFE43EB98 /* AEPLifecycle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */;
+			productName = AEPLifecycle;
+		};
+		5D7A6454742784E04589B3C0 /* AEPSignal */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8BA93B010A3B731082D5CFAE /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */;
+			productName = AEPSignal;
+		};
+		7D11D621B146920AB59A9E98 /* AEPUserProfile */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8B4A771E92C428A76C9394F2 /* XCRemoteSwiftPackageReference "aepsdk-userprofile-ios" */;
+			productName = AEPUserProfile;
+		};
+		3DCE567963FC46528E64A3DA /* AEPAssurance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5602EEC4B2A868D09A5EB95C /* XCRemoteSwiftPackageReference "aepsdk-assurance-ios" */;
+			productName = AEPAssurance;
+		};
+		C7A42627D39A32B4F917E621 /* AEPPlaces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D36AB155FA1EB396F29873F7 /* XCRemoteSwiftPackageReference "aepsdk-places-ios" */;
+			productName = AEPPlaces;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = 36E9BBF3D79C77D2709F4FE8 /* Project object */;
+}
