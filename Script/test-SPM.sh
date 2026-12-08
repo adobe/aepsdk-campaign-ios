@@ -29,18 +29,18 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(name: \"AEPCore\", url: \"https://github.com/adobe/aepsdk-core-ios.git\", .branch(\"main\")),
+        .package(url: \"https://github.com/adobe/aepsdk-core-ios.git\", branch: \"ios27-spm\"),
         .package(name: \"AEPCampaign\", path: \"../\"),
     ],
     targets: [
         .target(
             name: \"TestProject\",
             dependencies: [
-                .product(name: \"AEPCore\", package: \"AEPCore\"),
-                .product(name: \"AEPIdentity\", package: \"AEPCore\"),
-                .product(name: \"AEPLifecycle\", package: \"AEPCore\"),
-                .product(name: \"AEPServices\", package: \"AEPCore\"),
-                .product(name: \"AEPSignal\", package: \"AEPCore\"),
+                .product(name: \"AEPCore\", package: \"aepsdk-core-ios\"),
+                .product(name: \"AEPIdentity\", package: \"aepsdk-core-ios\"),
+                .product(name: \"AEPLifecycle\", package: \"aepsdk-core-ios\"),
+                .product(name: \"AEPServices\", package: \"aepsdk-core-ios\"),
+                .product(name: \"AEPSignal\", package: \"aepsdk-core-ios\"),
                 .product(name: \"AEPCampaign\", package: \"AEPCampaign\"),
             ])
     ]
