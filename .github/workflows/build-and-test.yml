@@ -28,7 +28,9 @@ jobs:
       ios-versions: '["18.5"]'
       run-validate: true
       run-test-ios-unit: true
-      run-test-ios-functional: true
+      # The functional tests call Identity.getExperienceCloudId, whose response wait in AEPCore is 1 second.
+      # Shared GitHub runners are often slower than that, so these tests run in CircleCI only (as on ios-27).
+      run-test-ios-functional: false
       run-build-xcframework-spm-sample-apps: true
       # Swift 6 and minimum toolchain (Xcode 15.4) checks need Xcode versions GitHub runners do not have; CircleCI runs them.
       run-build-swift6: false
