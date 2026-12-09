@@ -10,7 +10,8 @@
 # governing permissions and limitations under the License.
 #
 # Guards the test setup:
-#   1. The shipped package (Package.swift) never depends on AEPTestUtils and declares no test targets.
+#   1. The shipped package (Package.swift) never depends on AEPTestUtils and declares no test targets,
+#      and no CocoaPods files are left in the repository.
 #   2. SDK sources never import test-only modules.
 #   3. Every test/mock source file is compiled by a target of the SPM test project (and every file reference exists).
 #   4. The framework project compiles exactly the Sources SwiftPM compiles, with the same deployment targets.
@@ -37,6 +38,10 @@ fi
 # These helpers come from AEPTestUtils; local copies would shadow them.
 for leftover in AEPCampaign/Tests/TestHelpers/MockExtension.swift AEPCampaign/Tests/TestHelpers/TestableExtensionRuntime.swift; do
   [ -e "$leftover" ] && fail "$leftover must not exist (AEPTestUtils provides it)"
+done
+# CocoaPods was removed; a leftover root workspace or Podfile would bring it back for Xcode users.
+for leftover in Podfile Podfile.lock *.podspec *.xcworkspace; do
+  if [ -e "$leftover" ]; then fail "$leftover must not exist (CocoaPods was removed)"; fi
 done
 
 echo "== 2. SDK sources must not import test-only modules"

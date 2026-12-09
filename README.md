@@ -47,7 +47,9 @@ To generate `AEPCampaign.xcframework`, run the following Makefile target from th
 $ make archive
 ```
 
-This generates the xcframework under the `build` folder. Drag and drop the `.xcframework` to your app target in Xcode.
+This generates the xcframework under the `build` folder. Released builds are also attached to the [GitHub releases](https://github.com/adobe/aepsdk-campaign-ios/releases) as `AEPCampaign-<version>.xcframework.zip`.
+
+Drag and drop `AEPCampaign.xcframework` to your app target in Xcode, together with the `AEPCore`, `AEPServices`, `AEPIdentity` and `AEPRulesEngine` XCFrameworks from the [aepsdk-core-ios releases](https://github.com/adobe/aepsdk-core-ios/releases).
 
 ## Development
 
