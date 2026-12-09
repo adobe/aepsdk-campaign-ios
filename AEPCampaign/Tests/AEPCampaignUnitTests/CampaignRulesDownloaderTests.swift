@@ -15,6 +15,7 @@ import XCTest
 @testable import AEPServices
 @testable import AEPCore
 @testable import AEPCampaign
+import AEPTestUtils
 
 class CampaignRulesDownloaderTests: XCTestCase {
     var campaignRulesDownloader: CampaignRulesDownloader!

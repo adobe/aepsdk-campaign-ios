@@ -17,6 +17,7 @@ import Foundation
 @testable import AEPCampaign
 @testable import AEPIdentity
 @testable import AEPLifecycle
+import AEPTestUtils
 import UIKit
 
 class CampaignFunctionalTests: XCTestCase {

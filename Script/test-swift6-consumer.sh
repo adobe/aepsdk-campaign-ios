@@ -21,6 +21,7 @@ let package = Package(
         .library(name: \"$PROJECT_NAME\", targets: [\"$PROJECT_NAME\"])
     ],
     dependencies: [
+        .package(url: \"https://github.com/adobe/aepsdk-core-ios.git\", branch: \"ios27-spm\"),
         .package(name: \"AEPCampaign\", path: \"../\")
     ],
     targets: [

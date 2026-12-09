@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1220"
+   LastUpgradeVersion = "2700"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -39,26 +39,6 @@
          </BuildableReference>
       </CodeCoverageTargets>
       <Testables>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "3D10A6232625826D0049BDA1"
-               BuildableName = "AEPCampaignFunctionalTests.xctest"
-               BlueprintName = "AEPCampaignFunctionalTests"
-               ReferencedContainer = "container:AEPCampaign.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "3D10A639262582A60049BDA1"
-               BuildableName = "AEPCampaignUnitTests.xctest"
-               BlueprintName = "AEPCampaignUnitTests"
-               ReferencedContainer = "container:AEPCampaign.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
