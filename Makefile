@@ -71,21 +71,19 @@ open-app:
 # AEPCampaign supports iOS only (Package.swift declares no tvOS platform) and has no integration tests.
 test: unit-test-ios functional-test-ios
 
-# Failed tests are retried up to 3 times: the functional tests wait 5 seconds for the ECID, which
-# is sometimes too short on shared CI simulators (same as aepsdk-campaignclassic-ios).
 unit-test-ios:
 	@echo "######################################################################"
 	@echo "### Unit Testing iOS"
 	@echo "######################################################################"
 	rm -rf build/AEPCampaignUnitTests.xcresult
-	xcodebuild -test-iterations 3 -retry-tests-on-failure test -project $(TEST_PROJECT) -scheme "AEPCampaignUnitTests" -destination $(IOS_DESTINATION) -derivedDataPath "$(TEST_DERIVED_DATA)" -resultBundlePath build/AEPCampaignUnitTests.xcresult -enableCodeCoverage YES
+	xcodebuild test -project $(TEST_PROJECT) -scheme "AEPCampaignUnitTests" -destination $(IOS_DESTINATION) -derivedDataPath "$(TEST_DERIVED_DATA)" -resultBundlePath build/AEPCampaignUnitTests.xcresult -enableCodeCoverage YES
 
 functional-test-ios:
 	@echo "######################################################################"
 	@echo "### Functional Testing iOS"
 	@echo "######################################################################"
 	rm -rf build/AEPCampaignFunctionalTests.xcresult
-	xcodebuild -test-iterations 3 -retry-tests-on-failure test -project $(TEST_PROJECT) -scheme "AEPCampaignFunctionalTests" -destination $(IOS_DESTINATION) -derivedDataPath "$(TEST_DERIVED_DATA)" -resultBundlePath build/AEPCampaignFunctionalTests.xcresult -enableCodeCoverage YES
+	xcodebuild test -project $(TEST_PROJECT) -scheme "AEPCampaignFunctionalTests" -destination $(IOS_DESTINATION) -derivedDataPath "$(TEST_DERIVED_DATA)" -resultBundlePath build/AEPCampaignFunctionalTests.xcresult -enableCodeCoverage YES
 
 # Previous target names, kept as aliases.
 unit-test: unit-test-ios
